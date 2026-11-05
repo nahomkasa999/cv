@@ -40,7 +40,10 @@ export interface ResumeData {
     description: string;
     highlights?: readonly string[];
   }>;
-  skills: string[];
+  skills: Array<{
+    category: string;
+    items: string[];
+  }>;
   projects: Array<{
     title: string;
     techStack: string[];
